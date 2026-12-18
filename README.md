@@ -66,6 +66,8 @@ https://github.com/user-attachments/files/36418499/DSA_Mini_Project.pdf
 **Institution:** Techno Main Salt Lake, Kolkata
 
 ---
+*Developed as part of our second-year B.Tech Computer Science and Engineering coursework.*
+
 ## 🚀 How to Run
 
 Make sure GCC is installed.
@@ -76,4 +78,4 @@ gcc brute_force.c -o brute_force
 ./brute_force
 
 
-*Developed as part of our second-year B.Tech Computer Science and Engineering coursework.*
+
